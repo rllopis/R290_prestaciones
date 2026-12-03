@@ -44,6 +44,7 @@ function res = ciclo_simple(fluido, z, to, tk, RU, SUB, Rend, modo)
 %   COP           qo/wc (refrigeracion)
 %   COPh          qk/wc (bomba de calor)
 %   vsuc          volumen especifico en la aspiracion [m3/kg]
+%   vdis, vliq    volumen especifico en la descarga (2) y salida condensador (3) [m3/kg]
 %   VCC, VCH      capacidad volumetrica frigorifica qo/vsuc y calorifica qk/vsuc [kJ/m3]
 %   Tdis          temperatura de descarga [C]
 %   estados       tabla con los puntos 1, 2s, 2, 3, 4
@@ -81,7 +82,7 @@ function res = ciclo_simple(fluido, z, to, tk, RU, SUB, Rend, modo)
 
     % ---- resultado inicializado a NaN ---------------------------------
     campos = {'po','pk','t','glide_o','glide_k','qo','qk','wc','COP','COPh', ...
-              'vsuc','VCC','VCH','Tdis'};
+              'vsuc','vdis','vliq','VCC','VCH','Tdis'};
     res = struct();
     for i = 1:numel(campos), res.(campos{i}) = NaN; end
     res.estados = [];
@@ -141,7 +142,7 @@ function res = ciclo_simple(fluido, z, to, tk, RU, SUB, Rend, modo)
         % ---- 1: aspiracion (po, rocio + RU) ---------------------------
         if RU > 0
             T1 = Tdew_o + RU;
-            [h1, s1, d1] = rp('HSD','P',po,'T',T1);
+            [h1, s1, d1] = rp('HSD','T',T1,'P',po);
         else
             T1 = Tdew_o;
             [h1, s1, d1] = rp('HSD','P',po,'Q',1);
@@ -150,15 +151,15 @@ function res = ciclo_simple(fluido, z, to, tk, RU, SUB, Rend, modo)
         % ---- 2s y 2: descarga isentropica y real ----------------------
         h2s = rp('H','P',pk,'S',s1);
         h2  = h1 + (h2s - h1) / Rend;
-        T2  = rp('T','P',pk,'H',h2);
+        [T2, d2] = rp('TD','P',pk,'H',h2);
 
         % ---- 3: salida condensador (pk, burbuja - SUB) ----------------
         if SUB > 0
             T3 = Tbub_k - SUB;
-            h3 = rp('H','P',pk,'T',T3);
+            [h3, d3] = rp('HD','T',T3,'P',pk);
         else
             T3 = Tbub_k;
-            h3 = rp('H','P',pk,'Q',0);
+            [h3, d3] = rp('HD','P',pk,'Q',0);
         end
 
         % ---- 4: entrada evaporador (expansion isentalpica) ------------
@@ -182,6 +183,8 @@ function res = ciclo_simple(fluido, z, to, tk, RU, SUB, Rend, modo)
         res.COP     = qo / wc;
         res.COPh    = qk / wc;
         res.vsuc    = vsuc;
+        res.vdis    = 1 / d2;
+        res.vliq    = 1 / d3;
         res.VCC     = qo / vsuc;                 % kJ/m3
         res.VCH     = qk / vsuc;
         res.Tdis    = T2 - 273.15;               % C
@@ -190,7 +193,8 @@ function res = ciclo_simple(fluido, z, to, tk, RU, SUB, Rend, modo)
         P_bar  = [po; pk; pk; pk; po] / 100;
         T_C    = [T1; NaN; T2; T3; T4] - 273.15;
         h_kJkg = [h1; h2s; h2; h3; h4] / 1e3;
-        res.estados = table(Punto, P_bar, T_C, h_kJkg);
+        D_kgm3 = [d1; NaN; d2; d3; NaN];
+        res.estados = table(Punto, P_bar, T_C, h_kJkg, D_kgm3);
         res.ok = true;
 
     catch ME
