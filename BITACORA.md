@@ -17,7 +17,8 @@ Registro de lo que se hace en el repositorio y en la preparación de la presenta
   - [`docs/base_comparacion.md`](docs/base_comparacion.md): párrafo del criterio de presiones y nota sobre la carga de refrigerante;
   - [`docs/resena_historica.md`](docs/resena_historica.md): reseña histórica, texto para la diapositiva, datos por comprobar y fuentes;
   - [`docs/que_es_el_propano.md`](docs/que_es_el_propano.md): contenidos de la transparencia «¿Qué es el propano?».
-- `BITACORA.md` subida a `main` (commit `76d46b2`).
+- `BITACORA.md` subida a `main` (commit `76d46b2`); `docs/` subida en `9de0870`.
+- `docs/que_es_el_propano.md`: añadido un apartado sobre el límite práctico de la EN 378 (0,008 kg/m³ = 20 % del LII, m<sub>máx</sub> = PL × V, ejemplo de 40 m³) y los escalones de carga m₁, m₂ y m₃. *Pendiente: comprobar con el texto de la norma.*
 - Instaladas las extensiones de VS Code **Markdown All in One** (atajos, índice automático, vista previa) y **Markdown Preview Mermaid Support** (diagramas en la vista previa).
 - Creada esta bitácora (`BITACORA.md`).
 - Presentación: contenidos para la transparencia «¿Qué es el propano?»:
@@ -68,5 +69,6 @@ Registro de lo que se hace en el repositorio y en la preparación de la presenta
 - [ ] Añadir, si se quiere, la reseña histórica como introducción del PDF (texto en `docs/resena_historica.md`).
 - [ ] Comprobar los datos dudosos de la reseña histórica (lista en `docs/resena_historica.md`).
 - [ ] Revisar los GWP (tomados de AR4 de memoria) con el Anexo I del Reglamento 2024/573.
+- [ ] Comprobar en la EN 378-1 el límite práctico y los escalones m₁, m₂ y m₃ del R290.
 - [ ] Contrastar los datos de la FDS con la ficha del proveedor de R290.
 - [ ] Borrar el clon antiguo `C:\Users\Usuario\R290_prestaciones` (redundante).

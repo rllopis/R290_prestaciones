@@ -44,6 +44,35 @@ Es incoloro e inodoro. El propano para refrigeración no lleva odorizante.
 | Temperatura de autoignición | ≈ 470 °C |
 | Límite práctico (EN 378) | 0,008 kg/m³ |
 
+### Límite práctico (EN 378)
+
+El **límite práctico** (*practical limit*, PL) es la concentración máxima de refrigerante, en kg por m³ de local, que se acepta si toda la carga del equipo se fuga a la habitación. Por debajo de ese valor no hacen falta medidas de seguridad adicionales.
+
+La norma toma el valor más restrictivo de dos criterios:
+
+- **Toxicidad y asfixia:** el ATEL/ODL del propano es de unos 0,09 kg/m³, así que no es el criterio que manda.
+- **Inflamabilidad:** el 20 % del LII: 0,2 × 0,038 ≈ 0,0076, que se redondea a **0,008 kg/m³**.
+
+En el R290 manda la inflamabilidad. El factor 5 respecto a la mezcla inflamable cubre que el gas no se reparte uniformemente: el propano pesa más que el aire y se acumula cerca del suelo.
+
+La carga máxima es el límite práctico por el volumen del local más pequeño en el que puede fugarse el refrigerante:
+
+> m<sub>máx</sub> = PL × V<sub>local</sub>
+
+Ejemplo: en un dormitorio de 4 × 4 × 2,5 m = 40 m³, m<sub>máx</sub> = 0,008 × 40 = **0,32 kg** de R290. Comparado con las cargas de la comparativa (unos 0,8 kg para 10 kW en climatización; ver [base_comparacion.md](base_comparacion.md)), se ve por qué la carga es la barrera principal del R290 en equipos interiores.
+
+**Escalones de carga para refrigerantes inflamables.** Además del criterio simple, la EN 378 y la IEC 60335-2-40 usan escalones calculados a partir del LII y fórmulas que tienen en cuenta la superficie del local y la altura de instalación:
+
+| Escalón | Definición | R290 | Significado |
+|---|---|---|---|
+| m₁ | 4 m³ × LII | ≈ 0,15 kg | por debajo, prácticamente sin restricciones |
+| m₂ | 26 m³ × LII | ≈ 0,99 kg | origen de los ≈ 988 g por split citados en la [reseña histórica](resena_historica.md) |
+| m₃ | 130 m³ × LII | ≈ 4,9 kg | máximo en espacios ocupados con medidas adicionales |
+
+*Pendiente: comprobar con el texto de la norma (EN 378-1, anexo C y tablas de límites del anexo E).*
+
+### Clasificación y salud
+
 - Clasificación como refrigerante: **A3**, es decir, baja toxicidad (A) y alta inflamabilidad (3).
 - Salud:
   - No es tóxico.
