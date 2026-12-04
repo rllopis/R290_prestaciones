@@ -13,6 +13,11 @@ Registro de lo que se hace en el repositorio y en la preparación de la presenta
 
 ## 2026-12-04
 
+- Recuperadas las conversaciones anteriores (sesión abierta desde `C:\Users\Usuario`). Los textos que solo estaban en el chat se guardan en `docs/`:
+  - [`docs/base_comparacion.md`](docs/base_comparacion.md): párrafo del criterio de presiones y nota sobre la carga de refrigerante;
+  - [`docs/resena_historica.md`](docs/resena_historica.md): reseña histórica, texto para la diapositiva, datos por comprobar y fuentes;
+  - [`docs/que_es_el_propano.md`](docs/que_es_el_propano.md): contenidos de la transparencia «¿Qué es el propano?».
+- `BITACORA.md` subida a `main` (commit `76d46b2`).
 - Instaladas las extensiones de VS Code **Markdown All in One** (atajos, índice automático, vista previa) y **Markdown Preview Mermaid Support** (diagramas en la vista previa).
 - Creada esta bitácora (`BITACORA.md`).
 - Presentación: contenidos para la transparencia «¿Qué es el propano?»:
@@ -59,8 +64,9 @@ Registro de lo que se hace en el repositorio y en la preparación de la presenta
 
 ## Pendiente
 
-- [ ] Añadir al método del PDF el párrafo sobre la base de comparación (criterio de presiones).
-- [ ] Añadir, si se quiere, la reseña histórica como introducción del PDF.
+- [ ] Añadir al método del PDF el párrafo sobre la base de comparación (texto en `docs/base_comparacion.md`).
+- [ ] Añadir, si se quiere, la reseña histórica como introducción del PDF (texto en `docs/resena_historica.md`).
+- [ ] Comprobar los datos dudosos de la reseña histórica (lista en `docs/resena_historica.md`).
 - [ ] Revisar los GWP (tomados de AR4 de memoria) con el Anexo I del Reglamento 2024/573.
 - [ ] Contrastar los datos de la FDS con la ficha del proveedor de R290.
 - [ ] Borrar el clon antiguo `C:\Users\Usuario\R290_prestaciones` (redundante).
