@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1692" height="764" viewBox="0 0 1692 764" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1692" height="764" fill="#FFFFFF"/>
+<rect x="30" y="26" width="7" height="40" rx="2" fill="#1F6B4A"/>
+<text x="50" y="58" font-size="32" font-weight="700" fill="#14233C">Refrigeración estacionaria</text>
+<text x="50" y="90" font-size="16" fill="#5A6270">Prohibición de comercialización de equipos nuevos según el PCA del refrigerante · Reglamento (UE) 2024/573, anexo IV</text>
+<rect x="50" y="111" width="26" height="18" rx="4" fill="#ECEEF1" stroke="#C9CED6"/>
+<text x="84" y="125" font-size="15" fill="#3A4A66">Sin prohibición</text>
+<rect x="231" y="111" width="26" height="18" rx="4" fill="#D3DEEE" stroke="#9FB3D1"/>
+<text x="265" y="125" font-size="15" fill="#3A4A66">PCA &lt; 2500</text>
+<rect x="373" y="111" width="26" height="18" rx="4" fill="#FBE3B8" stroke="#E3B661"/>
+<text x="407" y="125" font-size="15" fill="#3A4A66">PCA &lt; 750</text>
+<rect x="507" y="111" width="26" height="18" rx="4" fill="#CDEBD5" stroke="#86C79A"/>
+<text x="541" y="125" font-size="15" fill="#3A4A66">PCA &lt; 150</text>
+<rect x="641" y="111" width="26" height="18" rx="4" fill="#1F6B4A" stroke="#1F6B4A"/>
+<text x="675" y="125" font-size="15" fill="#3A4A66">Sin gases fluorados</text>
+<text x="863" y="125" font-size="15" fill="#3A4A66"><tspan font-weight="700" fill="#C62828">R290</tspan> refrigerante natural (ejemplos orientativos)</text>
+<rect x="474" y="150" width="1188" height="36" rx="6" fill="#F2F4F7"/>
+<text x="34" y="174" font-size="15" font-weight="700" fill="#5A6270">EQUIPO</text>
+<line x1="474" y1="186" x2="474" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<text x="523.5" y="174" font-size="17" font-weight="700" fill="#3A4A66" text-anchor="middle">2024</text>
+<line x1="573" y1="186" x2="573" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<text x="622.5" y="174" font-size="17" font-weight="700" fill="#3A4A66" text-anchor="middle">2025</text>
+<line x1="672" y1="186" x2="672" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<text x="721.5" y="174" font-size="17" font-weight="700" fill="#3A4A66" text-anchor="middle">2026</text>
+<line x1="771" y1="186" x2="771" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<text x="820.5" y="174" font-size="17" font-weight="700" fill="#3A4A66" text-anchor="middle">2027</text>
+<line x1="870" y1="186" x2="870" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<text x="919.5" y="174" font-size="17" font-weight="700" fill="#3A4A66" text-anchor="middle">2028</text>
+<line x1="969" y1="186" x2="969" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<text x="1018.5" y="174" font-size="17" font-weight="700" fill="#3A4A66" text-anchor="middle">2029</text>
+<line x1="1068" y1="186" x2="1068" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<text x="1117.5" y="174" font-size="17" font-weight="700" fill="#3A4A66" text-anchor="middle">2030</text>
+<line x1="1167" y1="186" x2="1167" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<text x="1216.5" y="174" font-size="17" font-weight="700" fill="#3A4A66" text-anchor="middle">2031</text>
+<line x1="1266" y1="186" x2="1266" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<text x="1315.5" y="174" font-size="17" font-weight="700" fill="#3A4A66" text-anchor="middle">2032</text>
+<line x1="1365" y1="186" x2="1365" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<text x="1414.5" y="174" font-size="17" font-weight="700" fill="#3A4A66" text-anchor="middle">2033</text>
+<line x1="1464" y1="186" x2="1464" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<text x="1513.5" y="174" font-size="17" font-weight="700" fill="#3A4A66" text-anchor="middle">2034</text>
+<line x1="1563" y1="186" x2="1563" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<text x="1612.5" y="174" font-size="17" font-weight="700" fill="#3A4A66" text-anchor="middle">2035</text>
+<line x1="1662" y1="186" x2="1662" y2="584" stroke="#E3E6EA" stroke-width="1"/>
+<line x1="30" y1="272" x2="1662" y2="272" stroke="#E9ECF0" stroke-width="1"/>
+<g transform="translate(32,205)" stroke="#2B4C7E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="21" y="2" width="28" height="52" rx="3" fill="#F4F8FD"/><line x1="21" y1="20" x2="49" y2="20"/><line x1="44" y1="8" x2="44" y2="15"/><line x1="44" y1="26" x2="44" y2="38"/></g>
+<text x="114" y="229" font-size="17" font-weight="700" fill="#14233C">Frigoríficos y congeladores</text>
+<text x="114" y="251" font-size="15" fill="#5A6270">domésticos</text>
+<rect x="477" y="200" width="192" height="66" rx="8" fill="#CDEBD5" stroke="#86C79A"/>
+<text x="573" y="229.1" font-size="17" font-weight="700" fill="#1B5130" text-anchor="middle">HFC &lt; 150</text>
+<text x="573" y="248.8" font-size="15" fill="#1B5130" text-anchor="middle">R600a, <tspan font-weight="700" fill="#C62828">R290</tspan></text>
+<rect x="675" y="200" width="984" height="66" rx="8" fill="#1F6B4A" stroke="#1F6B4A"/>
+<text x="1167" y="229.1" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Sin gases fluorados*</text>
+<text x="1167" y="248.8" font-size="15" fill="#FFFFFF" text-anchor="middle">R600a, <tspan font-weight="700" fill="#FFD166">R290</tspan></text>
+<line x1="30" y1="350" x2="1662" y2="350" stroke="#E9ECF0" stroke-width="1"/>
+<g transform="translate(32,283)" stroke="#2B4C7E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="3" width="54" height="50" rx="3" fill="#F4F8FD"/><rect x="13" y="8" width="44" height="34" rx="1" fill="#DCEBFA"/><line x1="13" y1="19.3" x2="57" y2="19.3"/><line x1="13" y1="30.6" x2="57" y2="30.6"/><line x1="16" y1="47" x2="54" y2="47" stroke-dasharray="3 3"/></g>
+<text x="114" y="307" font-size="17" font-weight="700" fill="#14233C">Frigoríficos y congeladores</text>
+<text x="114" y="329" font-size="15" fill="#5A6270">comerciales autónomos (plug-in)</text>
+<rect x="477" y="278" width="1182" height="66" rx="8" fill="#CDEBD5" stroke="#86C79A"/>
+<text x="1068" y="307.1" font-size="17" font-weight="700" fill="#1B5130" text-anchor="middle">PCA &lt; 150 (a)</text>
+<text x="1068" y="326.8" font-size="15" fill="#1B5130" text-anchor="middle"><tspan font-weight="700" fill="#C62828">R290</tspan>, R600a, R744, R454C</text>
+<line x1="30" y1="428" x2="1662" y2="428" stroke="#E9ECF0" stroke-width="1"/>
+<g transform="translate(32,361)" stroke="#2B4C7E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="8,16 20,6 56,6 44,16" fill="#E3EEF9"/><polygon points="44,16 56,6 56,42 44,52" fill="#D3E2F2"/><rect x="8" y="16" width="36" height="36" rx="0" fill="#F4F8FD"/><rect x="14" y="22" width="16" height="30" rx="1" fill="none"/><line x1="26" y1="34" x2="26" y2="40"/><line x1="45" y1="27" x2="55" y2="27"/><line x1="47.5" y1="22.6699" x2="52.5" y2="31.3301"/><line x1="52.5" y1="22.6699" x2="47.5" y2="31.3301"/></g>
+<text x="114" y="385" font-size="17" font-weight="700" fill="#14233C">Otros equipos autónomos</text>
+<text x="114" y="407" font-size="15" fill="#5A6270">(cámaras compactas, monobloc)</text>
+<rect x="477" y="356" width="93" height="66" rx="8" fill="#D3DEEE" stroke="#9FB3D1"/>
+<text x="523.5" y="386.0" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="middle">HFC &lt; 2500</text>
+<text x="523.5" y="401.9" font-size="12" fill="#1F3A5F" text-anchor="middle">R449A, R134a</text>
+<rect x="576" y="356" width="1083" height="66" rx="8" fill="#CDEBD5" stroke="#86C79A"/>
+<text x="1117.5" y="385.1" font-size="17" font-weight="700" fill="#1B5130" text-anchor="middle">PCA &lt; 150*</text>
+<text x="1117.5" y="404.8" font-size="15" fill="#1B5130" text-anchor="middle"><tspan font-weight="700" fill="#C62828">R290</tspan>, R454C, R744</text>
+<line x1="30" y1="506" x2="1662" y2="506" stroke="#E9ECF0" stroke-width="1"/>
+<g transform="translate(32,439)" stroke="#2B4C7E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="20" width="36" height="32" rx="3" fill="#F4F8FD"/><circle cx="21" cy="36" r="11" fill="#FFFFFF"/><path d="M21 36 Q24.4866 28.523 17.9902 27.7307" stroke-width="1.6"/><path d="M21 36 Q12.7814 36.719 15.3435 42.7412" stroke-width="1.6"/><path d="M21 36 Q25.732 42.758 29.6663 37.5281" stroke-width="1.6"/><circle cx="21" cy="36" r="1.98" fill="#2B4C7E"/><rect x="44" y="5" width="24" height="12" rx="2" fill="#F4F8FD"/><line x1="48" y1="11" x2="64" y2="11"/><line x1="50" y1="22" x2="50" y2="28"/><line x1="56" y1="22" x2="56" y2="28"/><line x1="62" y1="22" x2="62" y2="28"/><path d="M39 30 H56 V17" stroke-dasharray="4 3"/></g>
+<text x="114" y="463" font-size="17" font-weight="700" fill="#14233C">Equipos partidos y a medida</text>
+<text x="114" y="485" font-size="15" fill="#5A6270">(unidades condensadoras)</text>
+<rect x="477" y="434" width="588" height="66" rx="8" fill="#D3DEEE" stroke="#9FB3D1"/>
+<text x="771" y="463.1" font-size="17" font-weight="700" fill="#1F3A5F" text-anchor="middle">PCA &lt; 2500 (a) (b)</text>
+<text x="771" y="482.8" font-size="15" fill="#1F3A5F" text-anchor="middle">R449A, R448A, R134a</text>
+<rect x="1071" y="434" width="588" height="66" rx="8" fill="#CDEBD5" stroke="#86C79A"/>
+<text x="1365" y="463.1" font-size="17" font-weight="700" fill="#1B5130" text-anchor="middle">PCA &lt; 150*</text>
+<text x="1365" y="482.8" font-size="15" fill="#1B5130" text-anchor="middle">R744, <tspan font-weight="700" fill="#C62828">R290</tspan>, R454C, R717</text>
+<g transform="translate(32,517)" stroke="#2B4C7E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="9" x2="66" y2="9"/><line x1="4" y1="15" x2="66" y2="15"/><rect x="6" y="22" width="14" height="24" rx="7" fill="#F4F8FD"/><rect x="28" y="22" width="14" height="24" rx="7" fill="#F4F8FD"/><rect x="50" y="22" width="14" height="24" rx="7" fill="#F4F8FD"/><line x1="13" y1="9" x2="13" y2="22"/><line x1="35" y1="9" x2="35" y2="22"/><line x1="57" y1="9" x2="57" y2="22"/><line x1="2" y1="50" x2="68" y2="50" stroke-width="3"/></g>
+<text x="114" y="541" font-size="17" font-weight="700" fill="#14233C">Centrales multicompresor</text>
+<text x="114" y="563" font-size="15" fill="#5A6270">comerciales ≥ 40 kW</text>
+<rect x="477" y="512" width="1182" height="66" rx="8" fill="#CDEBD5" stroke="#86C79A"/>
+<text x="1068" y="541.1" font-size="17" font-weight="700" fill="#1B5130" text-anchor="middle">PCA &lt; 150 (c)</text>
+<text x="1068" y="560.8" font-size="15" fill="#1B5130" text-anchor="middle">R744, <tspan font-weight="700" fill="#C62828">R290</tspan>, R454C</text>
+<text x="30" y="618" font-size="14" fill="#4A5568">* Salvo que sea necesario para cumplir requisitos de seguridad en el lugar de funcionamiento.</text>
+<text x="30" y="641" font-size="14" fill="#4A5568">(a) Hasta el 31/12/2024 la prohibición afectaba solo a los HFC; desde 2025 se aplica a todos los gases fluorados.</text>
+<text x="30" y="664" font-size="14" fill="#4A5568">(b) Excepto equipos destinados a enfriar productos por debajo de −50 °C.</text>
+<text x="30" y="687" font-size="14" fill="#4A5568">(c) Prohibición vigente desde 2022. En el circuito primario de los sistemas en cascada se admiten gases con PCA &lt; 1500.</text>
+<text x="30" y="710" font-size="14" fill="#4A5568">Mantenimiento: prohibido recargar con gases de PCA ≥ 2500 desde 2025 y, en refrigeración fija (excepto enfriadoras), de PCA ≥ 750 desde 2032 (art. 13.3 y 13.5).</text>
+<text x="30" y="733" font-size="13" font-style="italic" fill="#7A8494">Fuente: Reglamento (UE) 2024/573, anexo IV y art. 13. Fechas de prohibición: 1 de enero de cada año. Los equipos instalados antes de cada fecha pueden seguir funcionando. Refrigerantes de ejemplo orientativos.</text>
+</svg>

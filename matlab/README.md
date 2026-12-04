@@ -19,6 +19,8 @@ Cálculo de prestaciones del R290 (propano) frente a otros refrigerantes con REF
 | `graficos_relativos.pdf` | Los ocho diagramas relativos (dos por aplicación). |
 | `graficos_diametros.m` | Círculos de diámetro de tubería (aspiración, descarga, líquido) por aplicación, con escala común a las tres líneas. |
 | `diametros_tuberia.pdf` | Las cuatro figuras de diámetros (una página por aplicación). |
+| `cronograma_fgas.m` | Cronogramas 2024–2035 de prohibiciones de comercialización del Reglamento (UE) 2024/573 (anexo IV): refrigeración estacionaria, enfriadoras y bombas de calor, y aire acondicionado. Iconos propios, límite de PCA y refrigerantes de ejemplo con el R290 resaltado. No necesita REFPROP. Salida en `resultados/figuras/fgas/` (SVG para PowerPoint y PNG). |
+| `cronograma_fgas.pdf` | Los tres cronogramas F-Gas (una página cada uno). |
 | `resultados/` | Tablas (`.csv`, `comparativa_R290.xlsx`), figuras (`figuras/*.png`) y HTML de origen del PDF. |
 
 Para regenerar todo: `comparativa_R290` en MATLAB, con REFPROP en `C:\REFPROPGIT`. Las hipótesis (RU, SUB, rendimiento, velocidad y potencia de referencia), las condiciones y los refrigerantes de cada aplicación se cambian al principio del script. El PDF se genera imprimiendo el HTML con Edge o Chrome en modo headless.

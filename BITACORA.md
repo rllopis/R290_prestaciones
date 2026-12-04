@@ -13,6 +13,15 @@ Registro de lo que se hace en el repositorio y en la preparación de la presenta
 
 ## 2026-12-04
 
+- `matlab/cronograma_fgas.m`: cronogramas 2024–2035 de prohibiciones del Reglamento (UE) 2024/573, anexo IV, en tres imágenes:
+  - refrigeración estacionaria;
+  - enfriadoras y bombas de calor;
+  - aire acondicionado.
+  - Iconos propios, límite de PCA por tramo, refrigerantes de ejemplo con el R290 resaltado y notas (excepciones de seguridad, −50 °C, cascada, monosplit < 3 kg, prohibiciones de mantenimiento del art. 13).
+  - Salida: `resultados/figuras/fgas/*.svg` y `*.png`, y `cronograma_fgas.pdf`.
+  - Frío móvil descartado: el anexo IV no le pone prohibiciones de comercialización.
+  - Fechas tomadas del texto del reglamento en noticias.juridicas.com (EUR-Lex no se pudo descargar).
+  - [`docs/normativa_fgas.md`](docs/normativa_fgas.md): tablas del anexo IV (puntos 2 a 9) y del art. 13, criterios de las figuras, imágenes y diferencias con otros cronogramas que circulan.
 - Recuperadas las conversaciones anteriores (sesión abierta desde `C:\Users\Usuario`). Los textos que solo estaban en el chat se guardan en `docs/`:
   - [`docs/base_comparacion.md`](docs/base_comparacion.md): párrafo del criterio de presiones y nota sobre la carga de refrigerante;
   - [`docs/resena_historica.md`](docs/resena_historica.md): reseña histórica, texto para la diapositiva, datos por comprobar y fuentes;
@@ -69,6 +78,7 @@ Registro de lo que se hace en el repositorio y en la preparación de la presenta
 - [ ] Añadir, si se quiere, la reseña histórica como introducción del PDF (texto en `docs/resena_historica.md`).
 - [ ] Comprobar los datos dudosos de la reseña histórica (lista en `docs/resena_historica.md`).
 - [ ] Revisar los GWP (tomados de AR4 de memoria) con el Anexo I del Reglamento 2024/573.
+- [ ] Cotejar los cronogramas F-Gas con el anexo IV del DOUE (EUR-Lex).
 - [ ] Comprobar en la EN 378-1 el límite práctico y los escalones m₁, m₂ y m₃ del R290.
 - [ ] Contrastar los datos de la FDS con la ficha del proveedor de R290.
 - [ ] Borrar el clon antiguo `C:\Users\Usuario\R290_prestaciones` (redundante).
